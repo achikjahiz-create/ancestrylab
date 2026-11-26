@@ -34,6 +34,10 @@ docker compose up --build
 
 For exact sample discovery, open the corrected notebook in Colab/Jupyter with internet access. It downloads only the compact metadata in this stage, not the multi-gigabyte genotype matrix.
 
+## Multi-Agent Chat application
+
+A separate LangGraph + Ollama + optional OpenRouter application is included at [apps/multi-agent-chat](apps/multi-agent-chat/README.md). It has local-only mode, remote-model fallback, offline fake-model tests, and its own GitHub Actions workflow.
+
 ## Paper-specific reproduction
 
 For *The Genomic History of the Bronze Age Southern Levant* (Agranat-Tamir et al., 2020), reproduce the actual target/source cohorts, SNP intersection, right/outgroup set, qpWave/qpAdm design, uncertainty procedure and sensitivity analyses from the paper and supplement. Do not replace those methods with a generic least-squares mixture fit. The corrected notebook intentionally stops before formal modelling.
